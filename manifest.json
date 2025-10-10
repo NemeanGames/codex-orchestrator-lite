@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Codex Orchestrator Lite",
+  "version": "1.0.0",
+  "description": "Compact multi-tab orchestration panel for AI-assisted code ops.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Codex Orchestrator"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://*/", "http://*/"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
